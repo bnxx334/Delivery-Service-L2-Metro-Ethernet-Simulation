@@ -1,0 +1,141 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="yfwJ5yf0PK6iMU0563KB">
+    <mxGraphModel dx="1521" dy="1477" grid="1" gridSize="10" guides="0" tooltips="1" connect="0" arrows="0" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="blBw7zsysPGVG9CjrRnp-4" parent="1" style="sketch=0;points=[[0.5,0,0],[1,0.5,0],[0.5,1,0],[0,0.5,0],[0.145,0.145,0],[0.8555,0.145,0],[0.855,0.8555,0],[0.145,0.855,0]];verticalLabelPosition=bottom;html=1;verticalAlign=top;aspect=fixed;align=center;pointerEvents=1;shape=mxgraph.cisco19.rect;prIcon=router;fillColor=#FAFAFA;strokeColor=#005073;perimeter=ellipsePerimeter;labelPerimeter=1;" value="ADKS-DISTRO-01" vertex="1">
+          <mxGeometry height="40" width="40" x="440" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="blBw7zsysPGVG9CjrRnp-5" parent="1" style="sketch=0;points=[[0.5,0,0],[1,0.5,0],[0.5,1,0],[0,0.5,0],[0.145,0.145,0],[0.8555,0.145,0],[0.855,0.8555,0],[0.145,0.855,0]];verticalLabelPosition=bottom;html=1;verticalAlign=top;aspect=fixed;align=center;pointerEvents=1;shape=mxgraph.cisco19.rect;prIcon=router;fillColor=#FAFAFA;strokeColor=#005073;perimeter=ellipsePerimeter;labelPerimeter=1;" value="RO MPLS ANDAKASA (LAB)" vertex="1">
+          <mxGeometry height="40" width="40" x="560" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="blBw7zsysPGVG9CjrRnp-7" parent="1" style="sketch=0;points=[[0.5,0,0],[1,0.5,0],[0.5,1,0],[0,0.5,0],[0.145,0.145,0],[0.8555,0.145,0],[0.855,0.8555,0],[0.145,0.855,0]];verticalLabelPosition=bottom;html=1;verticalAlign=top;aspect=fixed;align=center;pointerEvents=1;shape=mxgraph.cisco19.rect;prIcon=router;fillColor=#FAFAFA;strokeColor=#005073;perimeter=ellipsePerimeter;labelPerimeter=1;" value="CORE - AS211407 - DPS - PENATIH" vertex="1">
+          <mxGeometry height="40" width="40" x="880" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="blBw7zsysPGVG9CjrRnp-9" edge="1" parent="1" source="blBw7zsysPGVG9CjrRnp-4" style="edgeStyle=elbowEdgeStyle;elbow=horizontal;endArrow=none;html=1;curved=0;rounded=0;endSize=8;startSize=8;strokeColor=#E07A5F;fontColor=#393C56;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#F2CC8F;exitX=0.5;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;entryX=-0.039;entryY=0.513;entryDx=0;entryDy=0;entryPerimeter=0;endFill=0;" target="blBw7zsysPGVG9CjrRnp-5" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.5" as="geometry">
+            <Array as="points">
+              <mxPoint x="460" y="220" />
+            </Array>
+            <mxPoint x="490" y="250" as="sourcePoint" />
+            <mxPoint x="540" y="200" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="blBw7zsysPGVG9CjrRnp-17" connectable="0" parent="blBw7zsysPGVG9CjrRnp-9" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontColor=#393C56;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Trunk" vertex="1">
+          <mxGeometry relative="1" x="-0.3331" y="-4" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="blBw7zsysPGVG9CjrRnp-10" edge="1" parent="1" source="blBw7zsysPGVG9CjrRnp-4" style="edgeStyle=elbowEdgeStyle;elbow=horizontal;endArrow=none;html=1;curved=0;rounded=0;endSize=8;startSize=8;strokeColor=#E07A5F;fontColor=#393C56;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#F2CC8F;entryX=0.044;entryY=0.478;entryDx=0;entryDy=0;entryPerimeter=0;endFill=0;exitX=0.551;exitY=1.015;exitDx=0;exitDy=0;exitPerimeter=0;" target="blBw7zsysPGVG9CjrRnp-6" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.6462" as="geometry">
+            <Array as="points">
+              <mxPoint x="460" y="420" />
+            </Array>
+            <mxPoint x="460" y="440" as="sourcePoint" />
+            <mxPoint x="588" y="291" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="blBw7zsysPGVG9CjrRnp-16" connectable="0" parent="blBw7zsysPGVG9CjrRnp-10" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontColor=#393C56;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Trunk" vertex="1">
+          <mxGeometry relative="1" x="0.4501" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="blBw7zsysPGVG9CjrRnp-11" edge="1" parent="1" style="edgeStyle=elbowEdgeStyle;elbow=horizontal;endArrow=none;html=1;curved=0;rounded=0;endSize=8;startSize=8;strokeColor=#E07A5F;fontColor=#393C56;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#F2CC8F;entryX=-0.002;entryY=0.533;entryDx=0;entryDy=0;entryPerimeter=0;endFill=0;" target="blBw7zsysPGVG9CjrRnp-7" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.2472" as="geometry">
+            <Array as="points">
+              <mxPoint x="780" y="350" />
+            </Array>
+            <mxPoint x="642.04" y="420" as="sourcePoint" />
+            <mxPoint x="718" y="461" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="blBw7zsysPGVG9CjrRnp-18" connectable="0" parent="blBw7zsysPGVG9CjrRnp-11" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontColor=#393C56;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Trunk" vertex="1">
+          <mxGeometry relative="1" x="-0.2695" y="-3" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="blBw7zsysPGVG9CjrRnp-12" edge="1" parent="1" source="blBw7zsysPGVG9CjrRnp-3" style="edgeStyle=elbowEdgeStyle;elbow=horizontal;endArrow=none;html=1;curved=0;rounded=0;endSize=8;startSize=8;strokeColor=#E07A5F;fontColor=#393C56;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#F2CC8F;exitX=0.564;exitY=0.114;exitDx=0;exitDy=0;exitPerimeter=0;endFill=0;entryX=0.051;entryY=0.556;entryDx=0;entryDy=0;entryPerimeter=0;" target="blBw7zsysPGVG9CjrRnp-1" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.7634" as="geometry">
+            <Array as="points">
+              <mxPoint x="100" y="410" />
+            </Array>
+            <mxPoint x="320" y="490" as="sourcePoint" />
+            <mxPoint x="418" y="391" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="blBw7zsysPGVG9CjrRnp-19" connectable="0" parent="blBw7zsysPGVG9CjrRnp-12" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontColor=#393C56;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Access" vertex="1">
+          <mxGeometry relative="1" x="-0.0806" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="blBw7zsysPGVG9CjrRnp-3" parent="1" style="sketch=0;points=[[0.5,0,0],[1,0.5,0],[0.5,1,0],[0,0.5,0],[0.145,0.145,0],[0.8555,0.145,0],[0.855,0.8555,0],[0.145,0.855,0]];verticalLabelPosition=bottom;html=1;verticalAlign=top;aspect=fixed;align=center;pointerEvents=1;shape=mxgraph.cisco19.rect;prIcon=router;fillColor=#FAFAFA;strokeColor=#005073;perimeter=ellipsePerimeter;labelPerimeter=1;" value="DPS-BANYUNET-941" vertex="1">
+          <mxGeometry height="40" width="40" x="80" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="blBw7zsysPGVG9CjrRnp-14" edge="1" parent="1" source="blBw7zsysPGVG9CjrRnp-1" style="edgeStyle=elbowEdgeStyle;elbow=horizontal;endArrow=none;html=1;curved=0;rounded=0;endSize=8;startSize=8;strokeColor=#E07A5F;fontColor=#393C56;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#F2CC8F;exitX=1.043;exitY=0.568;exitDx=0;exitDy=0;exitPerimeter=0;entryX=-0.038;entryY=0.571;entryDx=0;entryDy=0;entryPerimeter=0;endFill=0;" target="blBw7zsysPGVG9CjrRnp-4" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.59" as="geometry">
+            <Array as="points" />
+            <mxPoint x="340" y="439" as="sourcePoint" />
+            <mxPoint x="438" y="340" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="blBw7zsysPGVG9CjrRnp-15" connectable="0" parent="blBw7zsysPGVG9CjrRnp-14" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontColor=#393C56;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Interkoneksi via service SSTP" vertex="1">
+          <mxGeometry relative="1" x="0.2203" y="-1" as="geometry">
+            <mxPoint x="-17" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="blBw7zsysPGVG9CjrRnp-1" parent="1" style="sketch=0;points=[[0.5,0,0],[1,0.5,0],[0.5,1,0],[0,0.5,0],[0.145,0.145,0],[0.8555,0.145,0],[0.855,0.8555,0],[0.145,0.855,0]];verticalLabelPosition=bottom;html=1;verticalAlign=top;aspect=fixed;align=center;pointerEvents=1;shape=mxgraph.cisco19.rect;prIcon=router;fillColor=#FAFAFA;strokeColor=#005073;perimeter=ellipsePerimeter;labelPerimeter=1;" value="JKT-DISTRO-01" vertex="1">
+          <mxGeometry height="40" width="40" x="160" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="blBw7zsysPGVG9CjrRnp-6" parent="1" style="sketch=0;points=[[0.5,0,0],[1,0.5,0],[0.5,1,0],[0,0.5,0],[0.145,0.145,0],[0.8555,0.145,0],[0.855,0.8555,0],[0.145,0.855,0]];verticalLabelPosition=bottom;html=1;verticalAlign=top;aspect=fixed;align=center;pointerEvents=1;shape=mxgraph.cisco19.rect;prIcon=router;fillColor=#FAFAFA;strokeColor=#005073;perimeter=ellipsePerimeter;labelPerimeter=1;" value="SW CORE VLAN - DPS - PENATIH" vertex="1">
+          <mxGeometry height="40" width="40" x="600" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="blBw7zsysPGVG9CjrRnp-20" edge="1" parent="1" source="blBw7zsysPGVG9CjrRnp-1" style="edgeStyle=elbowEdgeStyle;elbow=horizontal;endArrow=none;html=1;curved=0;rounded=0;endSize=8;startSize=8;strokeColor=#E07A5F;fontColor=#393C56;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#F2CC8F;endFill=0;" target="blBw7zsysPGVG9CjrRnp-4" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.7217" as="geometry">
+            <Array as="points">
+              <mxPoint x="180" y="440" />
+            </Array>
+            <mxPoint x="200" y="470" as="sourcePoint" />
+            <mxPoint x="436" y="470" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="blBw7zsysPGVG9CjrRnp-21" connectable="0" parent="blBw7zsysPGVG9CjrRnp-20" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontColor=#393C56;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="&lt;span style=&quot;color: rgb(182, 184, 207); font-family: Helvetica; font-size: 11px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: center; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: nowrap; background-color: rgb(27, 29, 30); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none;&quot;&gt;Trunk&lt;/span&gt;&lt;span style=&quot;forced-color-adjust: none; box-shadow: none !important; color: light-dark(rgb(57, 60, 86), rgb(182, 184, 207)); font-family: Helvetica; font-size: 11px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: center; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: nowrap; background-color: transparent; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;&quot;&gt;&amp;nbsp;Link via Tunnel EOIP&lt;/span&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.4667" y="-1" as="geometry">
+            <mxPoint x="-93" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="blBw7zsysPGVG9CjrRnp-22" edge="1" parent="1" source="blBw7zsysPGVG9CjrRnp-6" style="edgeStyle=elbowEdgeStyle;elbow=vertical;endArrow=none;html=1;curved=0;rounded=0;endSize=8;startSize=8;strokeColor=#E07A5F;fontColor=#393C56;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#F2CC8F;endFill=0;exitX=0.44;exitY=0.761;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.502;entryY=1.004;entryDx=0;entryDy=0;entryPerimeter=0;" target="blBw7zsysPGVG9CjrRnp-7" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.7217" as="geometry">
+            <Array as="points">
+              <mxPoint x="620" y="549" />
+            </Array>
+            <mxPoint x="620" y="490" as="sourcePoint" />
+            <mxPoint x="900" y="490" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="blBw7zsysPGVG9CjrRnp-23" connectable="0" parent="blBw7zsysPGVG9CjrRnp-22" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontColor=#393C56;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="&lt;font color=&quot;#4b4d61&quot;&gt;&lt;span style=&quot;background-color: rgb(211, 213, 214);&quot;&gt;Interkoneksi via Service SSTP&lt;/span&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.4667" y="-1" as="geometry">
+            <mxPoint x="-121" y="33" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="blBw7zsysPGVG9CjrRnp-25" edge="1" parent="1" source="blBw7zsysPGVG9CjrRnp-7" style="edgeStyle=elbowEdgeStyle;elbow=horizontal;endArrow=none;html=1;curved=0;rounded=0;endSize=8;startSize=8;strokeColor=#E07A5F;fontColor=#393C56;defaultLabelBackgroundColor=page;labelPadding=0 4;fillColor=#F2CC8F;entryX=0.592;entryY=0.677;entryDx=0;entryDy=0;entryPerimeter=0;endFill=0;exitX=1.016;exitY=0.544;exitDx=0;exitDy=0;exitPerimeter=0;" target="blBw7zsysPGVG9CjrRnp-24" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.2764" as="geometry">
+            <Array as="points">
+              <mxPoint x="1103.68" y="350" />
+            </Array>
+            <mxPoint x="910" y="339" as="sourcePoint" />
+            <mxPoint x="1147.96" y="260" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="blBw7zsysPGVG9CjrRnp-26" connectable="0" parent="blBw7zsysPGVG9CjrRnp-25" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontColor=#393C56;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Access" vertex="1">
+          <mxGeometry relative="1" x="-0.2409" y="-3" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="blBw7zsysPGVG9CjrRnp-24" parent="1" style="sketch=0;points=[[0.5,0,0],[1,0.5,0],[0.5,1,0],[0,0.5,0],[0.145,0.145,0],[0.8555,0.145,0],[0.855,0.8555,0],[0.145,0.855,0]];verticalLabelPosition=bottom;html=1;verticalAlign=top;aspect=fixed;align=center;pointerEvents=1;shape=mxgraph.cisco19.rect;prIcon=router;fillColor=#FAFAFA;strokeColor=#005073;perimeter=ellipsePerimeter;labelPerimeter=1;" value="CORE - AS211407 - DPS - PENATIH" vertex="1">
+          <mxGeometry height="40" width="40" x="1080" y="200" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
